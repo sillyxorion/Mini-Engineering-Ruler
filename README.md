@@ -15,6 +15,7 @@ A maintained and updated, specialized multitool built around a straight edge, ru
 * **Infill:** Tested to work at 20% infill
 * **Supports:** None Required
 * **Additional Hardware:** No additional hardware required for MAIN-0 or prior iterations
+* **Temperature:** Tested functional at 220 C nozzle and 65 C bed on Bambu Lab A1
 
 ## How to Use
 * **Caliper & Protractor:** DESCRIPTION TO COME LATER
